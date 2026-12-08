@@ -542,6 +542,17 @@ th {
 }
 
 .about-art {
+  overflow: hidden;
+}
+
+.about-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-art {
   flex: 1;
   position: relative;
   height: 300px;
