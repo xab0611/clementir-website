@@ -168,16 +168,36 @@ a {
 }
 
 /* ---------- hero ---------- */
+/* ---------- hero ---------- */
 .hero {
+  position: relative;
+  overflow: hidden;
   padding: 90px 0;
   background-color: var(--wall);
-  /* dark layer on top of the photo so the text is easy to read */
-  background-image: linear-gradient(90deg, rgba(58, 21, 16, 0.95) 0%, rgba(58, 21, 16, 0.8) 45%, rgba(58, 21, 16, 0.3) 100%), url(../image/hapag-hero.jpg);
-  background-size: cover;
-  background-position: center;
+}
+
+.hero video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* dark layer on top of the video so the text is easy to read */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(58, 21, 16, 0.95) 0%, rgba(58, 21, 16, 0.8) 45%, rgba(58, 21, 16, 0.3) 100%);
+  z-index: 1;
 }
 
 .hero-grid {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: center;
   gap: 50px;
