@@ -585,7 +585,7 @@ th {
   margin-left: 0;
 }
 
-/* ---------- gallery and reviews ---------- */
+/* ---------- gallery ---------- */
 .gallery-section {
   background-color: var(--wall-dark);
   background-image: repeating-linear-gradient(90deg, #3A1510 0, #3A1510 46px, #32110C 46px, #32110C 48px);
@@ -622,21 +622,6 @@ th {
 
 .gallery-four {
   background-color: #4E6258;
-}
-
-.reviews-section {
-  text-align: center;
-}
-
-.review-content {
-  max-width: 650px;
-}
-
-.review-placeholder {
-  display: inline-block;
-  padding: 16px 26px;
-  border: 2px dashed var(--sand);
-  color: var(--sand);
 }
 
 /* ---------- footer (parquet floor) ---------- */
